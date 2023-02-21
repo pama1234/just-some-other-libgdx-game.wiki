@@ -8,16 +8,30 @@
 
 ![image](framework-graph.png "架构图")
 
-我们的游戏基于一个自制的类似[Processing](https://github.com/processing/processing)的框架，我们的这个框架可以简称为Processing-libgdx，Processing-libgdx是基于Libgdx和纯java和Kryo和其他一些库的，libgdx简单的来说是基于Java和AndroidSDK的
+我们的游戏基于一个自制的类似[Processing](https://github.com/processing/processing)的框架，我们的这个框架可以简称为Processing-libgdx，Processing-libgdx基于Libgdx和纯java和Kryo和其他一些库
 
-因此，可以通过阅读Processing的参考资料来了解Processing-libgdx的一些基本设定和理念
+因此，可以通过阅读[Processing的参考资料](https://processing.org/reference)来了解Processing-libgdx的一些基本设定和理念
 
 以下是目录：
 
-0. [环境配置](Env)
-1. [创建新草图](UtilScreen)
-2. [画图方法](RectAndCircle)
-3. [事件监听](MouseAndKey)
-4. [实体系统（类似ECS）](EntityListener)
+1. [环境配置](Env)
+2. [创建新草图](UtilScreen)
+3. [画图方法](RectAndCircle)
+4. [事件监听](MouseAndKey)
+5. [实体系统（类似ECS）](EntityListener)
 
 ## Tutorial
+
+![image](framework-graph.png "framework-graph")
+
+Our game is based on a self-made framework similar to [Processing](https://github.com/processing/processing),Our framework can be called as Processing-libgdx for short. Processing-libgdx is based on Libgdx, Kryo and other java libraries.
+
+Therefore, you can understand some basic settings and concepts of Processing-libgdx by reading the [reference page of Processing](https://processing.org/reference)
+
+以下是目录：
+
+1. [环境配置](Env)
+2. [创建新草图](UtilScreen)
+3. [画图方法](RectAndCircle)
+4. [事件监听](MouseAndKey)
+5. [实体系统（类似ECS）](EntityListener)
