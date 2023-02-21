@@ -8,4 +8,4 @@
 
 [pama1234.gdx.util.info.MouseInfo](https://github.com/pama1234/just-some-other-libgdx-game/blob/master/core/src/main/java/pama1234/gdx/util/info/MouseInfo.java)
 
-[pama1234.gdx.util.info.MouseInfo](https://github.com/pama1234/just-some-other-libgdx-game/blob/master/core/src/main/java/pama1234/gdx/util/info/TouchInfo.java)
+[pama1234.gdx.util.info.TouchInfo](https://github.com/pama1234/just-some-other-libgdx-game/blob/master/core/src/main/java/pama1234/gdx/util/info/TouchInfo.java)

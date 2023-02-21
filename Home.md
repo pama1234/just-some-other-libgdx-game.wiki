@@ -12,4 +12,4 @@
 
 As we all know, programmers need good tutorials and documents to quickly master the project and then work harder to submit, so I, Pama1234, will be sure to write this later!
 
-CLICK HERE!!!→→→[Get started](GetStarted)←←←
+CLICK HERE!!!→→→[Get started](GetStarted#tutorial)←←←

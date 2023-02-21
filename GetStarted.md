@@ -1,5 +1,7 @@
 # 新手教程
 
+[返回主页](Home)
+
 [中文](#教程) | [English](#tutorial)
 
 ## 教程
@@ -21,6 +23,8 @@
 5. [实体系统（类似ECS）](EntityListener)
 
 ## Tutorial
+
+[Home](Home#the-wiki)
 
 ![image](framework-graph.png "framework-graph")
 

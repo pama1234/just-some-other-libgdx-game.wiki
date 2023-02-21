@@ -12,6 +12,8 @@
 
 ## Creating new sketch
 
+[back](GetStarted#tutorial)
+
 First, all sketches that can be run indirectly need to inherit from `UtilScreen2D` or `UtilScreen3D`
 
 ![image](UtilScreenCore.png "UtilScreen的继承关系")
