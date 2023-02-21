@@ -1,5 +1,7 @@
 # 创建新草图
 
+[返回目录](GetStarted)
+
 [中文](#如何创建新草图) | [English](#creating-new-sketch)
 
 ## 如何创建新草图
