@@ -6,8 +6,12 @@
 
 ## 如何创建新草图
 
-首先，所有可以运行的草图都需要继承自`UtilScreen2D`或`UtilScreen3D`
+首先，所有可以间接运行的草图都需要继承自`UtilScreen2D`或`UtilScreen3D`
 
 ![image](UtilScreenCore.png "UtilScreen的继承关系")
 
 ## Creating new sketch
+
+First, all sketches that can be run indirectly need to inherit from `UtilScreen2D` or `UtilScreen3D`
+
+![image](UtilScreenCore.png "UtilScreen的继承关系")

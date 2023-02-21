@@ -28,10 +28,10 @@ Our game is based on a self-made framework similar to [Processing](https://githu
 
 Therefore, you can understand some basic settings and concepts of Processing-libgdx by reading the [reference page of Processing](https://processing.org/reference)
 
-以下是目录：
+Index：
 
-1. [环境配置](Env)
-2. [创建新草图](UtilScreen)
-3. [画图方法](RectAndCircle)
-4. [事件监听](MouseAndKey)
-5. [实体系统（类似ECS）](EntityListener)
+1. [set up environment](Env)
+2. [create new sketch](UtilScreen)
+3. [how to draw](RectAndCircle)
+4. [event listeners](MouseAndKey)
+5. [entity system](EntityListener)
