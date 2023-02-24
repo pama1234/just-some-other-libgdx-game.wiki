@@ -34,8 +34,8 @@ Therefore, you can understand some basic settings and concepts of Processing-lib
 
 Index：
 
-1. [set up environment](Env)
-2. [create new sketch](UtilScreen)
+1. [set up environment](Env#configure-environment)
+2. [create new sketch](UtilScreen#creating-new-sketch)
 3. [how to draw](RectAndCircle)
 4. [event listeners](MouseAndKey)
 5. [entity system](EntityListener)
