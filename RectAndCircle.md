@@ -2,6 +2,10 @@
 
 [返回目录](GetStarted)
 
+## How to draw
+
+[back](GetStarted#tutorial)
+
 可参考[Processing的参考页面](https://processing.org/reference)
 
 画一个跟随鼠标的圆，感受四种圆的差异所在
